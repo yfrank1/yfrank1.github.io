@@ -1,5 +1,28 @@
 [
   {
+    "title": "Pace: Eliminating Coherence Churn in Partially-Coherent Shared CXL Memory",
+    "authors": [
+      "Qing Wang",
+      "Fan Yang",
+      "Hao Guo",
+      "Zhuohui Duan",
+      "Youmin Chen",
+      "Xiaojian Liao",
+      "Yuhao Zhang",
+      "Zhihang Tang",
+      "Chengying Huan",
+      "Guihai Chen",
+      "Chen Tian"
+    ],
+    "venue": "25th USENIX Conference on File and Storage Technologies",
+    "short": "FAST'27",
+    "year": 2027,
+    "link": null,
+    "note": "Accepted; to appear",
+    "ccfLabel": "CCF-A",
+    "ccfSource": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
+  },
+  {
     "title": "Tape in the Cloud: A Cost-Efficient Archive Storage System",
     "authors": [
       "Fan Yang*",
